@@ -1,9 +1,7 @@
-use std::fmt::{Display, Formatter};
-
 struct User {
     username: String,
-    email: String,
-    sign_in_count: u64,
+    _email: String,
+    _sign_in_count: u64,
     active: bool,
 }
 
@@ -43,8 +41,8 @@ fn main() {
     user1.username = String::from("lore-le");
     println!("The user's name is {}", user1.username);
 
-    let user3 = User {
-        email: String::from("test@mail.ch"),
+    let _user3 = User {
+        _email: String::from("test@mail.ch"),
         username: String::from("test3"),
         ..user1
     };
@@ -79,9 +77,9 @@ fn main() {
 
 fn build_user(email: String, username: String) -> User {
     User {
-        email,
+        _email: email,
         username,
         active: true,
-        sign_in_count: 1,
+        _sign_in_count: 1,
     }
 }

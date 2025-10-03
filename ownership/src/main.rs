@@ -8,15 +8,15 @@ fn main() {
     */
 
     {
-        let s: &str = "hello"; // value is on the stack
-        let s: String = String::from("hello"); // value is on the heap
+        let _s: &str = "hello"; // value is on the stack
+        let _s: String = String::from("hello"); // value is on the heap
     }
 
     let x = 5;
-    let y = x; // copy
+    let _y = x; // copy
 
     let s1 = String::from("hello");
-    let s2 = s1.clone();
+    let _s2 = s1.clone();
 
     println!("{}, world!", s1);
 
@@ -38,7 +38,7 @@ fn main() {
     println!("The length of '{}' is {}.", s1, len);
 }
 
-fn takes_ownership(some_string: String) {
+fn _takes_ownership(some_string: String) {
     println!("{}", some_string);
 }
 

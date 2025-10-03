@@ -1,5 +1,3 @@
-use std::collections::hash_map::Keys;
-
 enum IPAddressKind {
     V4(u8, u8, u8, u8),
     V6(String),
@@ -13,23 +11,23 @@ enum Message {
 }
 
 impl Message {
-    fn some_function() {
+    fn _some_function() {
         println!("Some function");
     }
 }
 
-struct IPAddress {
+struct _IPAddress {
     kind: IPAddressKind,
     address: String,
 }
 
 fn main() {
-    let four = IPAddressKind::V4;
-    let six = IPAddressKind::V6;
+    let _four = IPAddressKind::V4;
+    let _six = IPAddressKind::V6;
 
-    let localhost = IPAddressKind::V4(127, 0, 0, 1);
+    let _localhost = IPAddressKind::V4(127, 0, 0, 1);
 
-    let num = Some(3);
+    let _num = Some(3);
 }
 
-fn route(kind: IPAddressKind) {}
+fn _route(_kind: IPAddressKind) {}
